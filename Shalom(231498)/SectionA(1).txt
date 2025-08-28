@@ -1,0 +1,9 @@
+List - list is define as the collection and storage of item in order, it also allow changes (add, remove, delete)
+just like a book store
+
+method
+length
+size
+
+example 
+Foodstore = [Rice, Beans, yams, Bread]
